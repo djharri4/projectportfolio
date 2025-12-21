@@ -118,15 +118,14 @@ export function Navigation() {
               >
                 <Linkedin className="h-5 w-5" />
               </a>
-              <a
-                href="/resume.pdf"
-                download
+              <Link
+                href="/resume"
                 className="p-2 rounded-lg hover:bg-accent transition-colors flex items-center gap-2"
-                aria-label="Download Resume"
+                aria-label="View Resume"
               >
                 <FileText className="h-5 w-5" />
                 <span className="hidden lg:inline text-sm">Resume</span>
-              </a>
+              </Link>
             </div>
 
             {/* Mobile Menu Button */}

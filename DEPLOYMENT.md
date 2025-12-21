@@ -33,10 +33,12 @@ No environment variables are required for basic functionality, but you may want 
 
 - [ ] Update contact email in `app/contact/page.tsx`
 - [ ] Add actual GitHub/LinkedIn URLs in `components/navigation.tsx`
-- [ ] Add resume PDF to `public/resume.pdf`
+- [x] Resume PDF added at `public/Devonte_Resume_pe.pdf`
 - [ ] Replace placeholder images with actual project screenshots
 - [ ] Update project data in `lib/projects.ts` with real projects
 - [ ] Test all links and navigation
 - [ ] Verify responsive design on mobile devices
 - [ ] Test theme toggle functionality
 - [ ] Check accessibility with screen readers
+
+

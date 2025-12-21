@@ -21,8 +21,8 @@ export default function ProjectsPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h1 className="text-5xl sm:text-6xl font-bold mb-4">Projects</h1>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+          <h1 className="text-4xl xs:text-5xl sm:text-6xl font-bold mb-4 px-2">Projects</h1>
+          <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto px-4">
             Interactive solutions showcasing technical expertise and creative problem-solving
           </p>
         </motion.div>
@@ -82,3 +82,5 @@ export default function ProjectsPage() {
     </div>
   );
 }
+
+
