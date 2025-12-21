@@ -50,36 +50,17 @@ export default function HomePage() {
           style={{ opacity, scale }}
         >
           <motion.h1
-            className="text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-bold mb-4 sm:mb-6 px-2"
+            className="text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-bold mb-4 sm:mb-6 px-2 leading-[1.1]"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            {["A guy that just", "happens to code."].map(
-              (line, i) => (
-                <motion.span
-                  key={i}
-                  className="block relative"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: i * 0.3, duration: 0.6 }}
-                >
-                  <span className="bg-gradient-to-r from-foreground via-primary to-purple-500 bg-clip-text text-transparent">
-                    {line.split("").map((char, charIndex) => (
-                      <motion.span
-                        key={charIndex}
-                        className="inline-block"
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: i * 0.3 + charIndex * 0.02 }}
-                      >
-                        {char === " " ? "\u00A0" : char}
-                      </motion.span>
-                    ))}
-                  </span>
-                </motion.span>
-              )
-            )}
+            <span className="block text-foreground sm:bg-gradient-to-r sm:from-foreground sm:via-primary sm:to-purple-500 sm:bg-clip-text sm:text-transparent pb-0.5 sm:pb-1">
+              A guy that just
+            </span>
+            <span className="block text-foreground sm:bg-gradient-to-r sm:from-foreground sm:via-primary sm:to-purple-500 sm:bg-clip-text sm:text-transparent">
+              happens to code.
+            </span>
           </motion.h1>
 
           <motion.p
