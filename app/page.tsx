@@ -50,12 +50,13 @@ export default function HomePage() {
           style={{ opacity, scale }}
         >
           <motion.h1
-            className="text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-bold mb-4 sm:mb-6 px-2 leading-[1.1]"
+            className="text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-bold mb-4 sm:mb-6 px-2 leading-[1.2]"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
+            style={{ paddingBottom: '0.125em' }}
           >
-            <span className="block text-foreground sm:bg-gradient-to-r sm:from-foreground sm:via-primary sm:to-purple-500 sm:bg-clip-text sm:text-transparent pb-0.5 sm:pb-1">
+            <span className="block text-foreground sm:bg-gradient-to-r sm:from-foreground sm:via-primary sm:to-purple-500 sm:bg-clip-text sm:text-transparent" style={{ paddingBottom: '0.15em' }}>
               A guy that just
             </span>
             <span className="block text-foreground sm:bg-gradient-to-r sm:from-foreground sm:via-primary sm:to-purple-500 sm:bg-clip-text sm:text-transparent">
